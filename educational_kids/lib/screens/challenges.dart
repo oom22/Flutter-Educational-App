@@ -19,7 +19,7 @@ class Challenges extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Text(
-                      "Profile",
+                      "Challenges",
                       style: TextStyle(
                         fontWeight: FontWeight.bold,
                         fontSize: 30,
@@ -32,15 +32,7 @@ class Challenges extends StatelessWidget {
               Container(
                 height: 130,
                 decoration: BoxDecoration(
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.grey,
-                      spreadRadius: 4,
-                      blurRadius: 7,
-                      offset: Offset(0, 3), // changes position of shadow
-                    ),
-                  ],
-
+                  border: Border.all(color: Colors.grey),
                   borderRadius: BorderRadius.circular(25),
                   color: Colors.white,
                 ),
@@ -75,15 +67,7 @@ class Challenges extends StatelessWidget {
               Container(
                 height: 130,
                 decoration: BoxDecoration(
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.grey,
-                      spreadRadius: 4,
-                      blurRadius: 7,
-                      offset: Offset(0, 3), // changes position of shadow
-                    ),
-                  ],
-
+                  border: Border.all(color: Colors.grey),
                   borderRadius: BorderRadius.circular(25),
                   color: Colors.white,
                 ),
@@ -113,15 +97,7 @@ class Challenges extends StatelessWidget {
               Container(
                 height: 130,
                 decoration: BoxDecoration(
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.grey,
-                      spreadRadius: 4,
-                      blurRadius: 7,
-                      offset: Offset(0, 3), // changes position of shadow
-                    ),
-                  ],
-
+                  border: Border.all(color: Colors.grey),
                   borderRadius: BorderRadius.circular(25),
                   color: Colors.white,
                 ),
@@ -151,15 +127,7 @@ class Challenges extends StatelessWidget {
               Container(
                 height: 130,
                 decoration: BoxDecoration(
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.grey,
-                      spreadRadius: 4,
-                      blurRadius: 7,
-                      offset: Offset(0, 3), // changes position of shadow
-                    ),
-                  ],
-
+                  border: Border.all(color: Colors.grey),
                   borderRadius: BorderRadius.circular(25),
                   color: Colors.white,
                 ),

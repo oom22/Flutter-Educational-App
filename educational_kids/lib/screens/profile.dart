@@ -46,7 +46,7 @@ class _statee extends State<PofilePage> {
                     LoginInfo.userName,
                     style: TextStyle(fontSize: 30, fontWeight: FontWeight.w400),
                   )),
-                  SizedBox(width: 100),
+                  SizedBox(width: 72),
                   CircleAvatar(
                     backgroundColor: Colors.white,
                     radius: 70,
@@ -72,7 +72,7 @@ class _statee extends State<PofilePage> {
               ),
               Divider(color: Colors.black),
               Image.asset('assets/images/friends_update.png'),
-              SizedBox(height: 9),
+              SizedBox(height: 15),
               Text('Statistics', style: TextStyle(fontSize: 32)),
               Wrap(
                 spacing: 10,
