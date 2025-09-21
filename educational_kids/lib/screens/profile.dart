@@ -1,5 +1,3 @@
-import 'dart:io';
-
 import 'package:educational_kids/features/login_info/login_info.dart';
 import 'package:educational_kids/screens/challenges.dart';
 import 'package:flutter/material.dart';
@@ -11,6 +9,7 @@ class PofilePage extends StatefulWidget {
   State<StatefulWidget> createState() => _statee();
 }
 
+// ignore: camel_case_types
 class _statee extends State<PofilePage> {
   @override
   Widget build(BuildContext context) {
@@ -19,7 +18,6 @@ class _statee extends State<PofilePage> {
       body: SafeArea(
         child: Center(
           child: ListView(
-            // padding: EdgeInsets.only(left: 5, right: 5),
             children: [
               Container(
                 color: Color.fromARGB(255, 233, 232, 231),
@@ -42,10 +40,11 @@ class _statee extends State<PofilePage> {
               Row(
                 children: [
                   SizedBox(width: 20),
-                  (Text(
+
+                  Text(
                     LoginInfo.userName,
                     style: TextStyle(fontSize: 30, fontWeight: FontWeight.w400),
-                  )),
+                  ),
                   SizedBox(width: 72),
                   CircleAvatar(
                     backgroundColor: Colors.white,
@@ -219,15 +218,8 @@ class _statee extends State<PofilePage> {
                 height: 220,
 
                 decoration: BoxDecoration(
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.grey,
-                      spreadRadius: 4,
-                      blurRadius: 7,
-                      offset: Offset(0, 3), // changes position of shadow
-                    ),
-                  ],
-                  border: Border.all(),
+                  border: Border.all(color: Colors.grey),
+                  borderRadius: BorderRadius.circular(25),
                   color: Colors.white,
                 ),
                 child: Column(
@@ -269,16 +261,6 @@ class _statee extends State<PofilePage> {
                       child: Container(
                         height: 44,
                         width: 320,
-                        child: Center(
-                          child: Text(
-                            'INVITE FRIENDS',
-                            style: TextStyle(
-                              color: Colors.white,
-                              fontWeight: FontWeight.bold,
-                              fontSize: 20,
-                            ),
-                          ),
-                        ),
                         decoration: BoxDecoration(
                           color: Color.fromARGB(255, 2, 161, 251),
                           borderRadius: BorderRadius.circular(15),
@@ -290,6 +272,16 @@ class _statee extends State<PofilePage> {
                               spreadRadius: 0.0,
                             ),
                           ],
+                        ),
+                        child: Center(
+                          child: Text(
+                            'INVITE FRIENDS',
+                            style: TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.bold,
+                              fontSize: 20,
+                            ),
+                          ),
                         ),
                       ),
                     ),

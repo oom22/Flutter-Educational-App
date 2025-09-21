@@ -1,7 +1,8 @@
-import 'package:educational_kids/screens/first_unit.dart';
 import 'package:flutter/material.dart';
 
 class LockedVerbalSkill extends StatelessWidget {
+  const LockedVerbalSkill({super.key});
+
   @override
   Widget build(BuildContext context) {
     return InkWell(

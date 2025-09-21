@@ -1,4 +1,3 @@
-import 'package:educational_kids/screens/first_unit.dart';
 import 'package:educational_kids/screens/profile.dart';
 import 'package:flutter/material.dart';
 
@@ -20,7 +19,7 @@ class VerbalSkill extends StatelessWidget {
         alignment: AlignmentDirectional.center,
         children: [
           Image.asset('assets/images/base_course_icon.png'),
-          this.verbalSkillImage,
+          verbalSkillImage,
         ],
       ),
     );

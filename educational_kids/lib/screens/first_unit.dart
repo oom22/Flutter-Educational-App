@@ -3,6 +3,8 @@ import 'package:educational_kids/custom_widgets/unlocked_verbal_skill.dart';
 import 'package:flutter/material.dart';
 
 class FirstUnit extends StatelessWidget {
+  const FirstUnit({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(

@@ -26,11 +26,11 @@ class UnlockedUnit extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Text(
-              this.name,
+              name,
               style: TextStyle(fontSize: 25, fontWeight: FontWeight.w500),
             ),
             SizedBox(height: 80),
-            this.indecator,
+            indecator,
           ],
         ),
       ),

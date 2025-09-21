@@ -1,15 +1,16 @@
-import 'dart:ui';
-
 import 'package:educational_kids/features/login_info/login_info.dart';
 import 'package:educational_kids/screens/units.dart';
 import 'package:flutter/material.dart';
 
 class LoginPage extends StatefulWidget {
+  const LoginPage({super.key});
+
   @override
   State<StatefulWidget> createState() => _stateee();
 }
 
 @override
+// ignore: camel_case_types
 class _stateee extends State<LoginPage> {
   final _formKey = GlobalKey<FormState>();
   final _usernameController = TextEditingController();
@@ -47,8 +48,9 @@ class _stateee extends State<LoginPage> {
                         labelText: 'Username',
                       ),
                       validator: (value) {
-                        if ((value == null || value.isEmpty))
+                        if ((value == null || value.isEmpty)) {
                           return "please enter a valid username";
+                        }
 
                         return null;
                       },
@@ -65,9 +67,9 @@ class _stateee extends State<LoginPage> {
                         labelText: 'Password',
                       ),
                       validator: (value) {
-                        if ((value == null || value.isEmpty))
+                        if ((value == null || value.isEmpty)) {
                           return "please enter a valid password";
-
+                        }
                         return null;
                       },
                     ),

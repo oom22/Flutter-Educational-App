@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 class LockedUnit extends StatelessWidget {
+  const LockedUnit({super.key});
+
   @override
   Widget build(BuildContext context) {
     return Container(
